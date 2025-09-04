@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher's Day - Standard Deviation of Excellence</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="invitation-container">
+        <!-- Floating Mathematical Symbols -->
+        <div class="floating-symbols">
+            <span class="symbol" style="--delay: 0s;">x</span>
+            <span class="symbol" style="--delay: 0.5s;">+</span>
+            <span class="symbol" style="--delay: 1s;">∩</span>
+            <span class="symbol" style="--delay: 1.5s;">÷</span>
+            <span class="symbol" style="--delay: 2s;">z</span>
+            <span class="symbol" style="--delay: 2.5s;">√</span>
+            <span class="symbol" style="--delay: 3s;">∑</span>
+            <span class="symbol" style="--delay: 3.5s;">y</span>
+            <span class="symbol" style="--delay: 4s;">∞</span>
+        </div>
+
+        <!-- Main Content -->
+        <div class="content-wrapper">
+            <!-- Header with Icons -->
+            <div class="header-icons">
+                <div class="icon book-icon">📚</div>
+                <div class="icon pencil-icon">✏️</div>
+            </div>
+
+            <!-- Main Title -->
+            <div class="title-section">
+                <h1 class="main-title">
+                    <span class="standard">STANDARD</span>
+                    <span class="deviation">DEVIATION</span>
+                    <span class="of">of</span>
+                    <span class="excellence">EXCELLENCE</span>
+                </h1>
+            </div>
+
+            <!-- Message Section -->
+            <div class="message-section">
+                <p class="main-message">
+                    Among all the data points in our learning journey, 
+                    you are the one that stands out — our 
+                    <strong>positive standard deviation!</strong>
+                </p>
+            </div>
+
+            <!-- Scatter Plot Animation -->
+            <div class="chart-container">
+                <svg class="scatter-plot" viewBox="0 0 200 120">
+                    <!-- Axes -->
+                    <line x1="20" y1="100" x2="180" y2="100" stroke="#4a9b8e" stroke-width="2"/>
+                    <line x1="20" y1="100" x2="20" y2="20" stroke="#4a9b8e" stroke-width="2"/>
+                    
+                    <!-- Data Points -->
+                    <circle class="data-point" cx="40" cy="80" r="4" fill="#ff6b5a"/>
+                    <circle class="data-point" cx="60" cy="70" r="4" fill="#ff6b5a"/>
+                    <circle class="data-point" cx="80" cy="60" r="4" fill="#ff6b5a"/>
+                    <circle class="data-point" cx="100" cy="50" r="4" fill="#ff6b5a"/>
+                    <circle class="data-point special-point" cx="120" cy="35" r="5" fill="#ffd23f"/>
+                    <circle class="data-point" cx="140" cy="65" r="4" fill="#ff6b5a"/>
+                    <circle class="data-point" cx="160" cy="75" r="4" fill="#ff6b5a"/>
+                </svg>
+            </div>
+
+            <!-- Student Name -->
+            <div class="student-name">
+                <h2>SHAINEE SAHA</h2>
+            </div>
+
+            <!-- Event Details -->
+            <div class="event-section">
+                <p class="invitation-text">We invite you to our</p>
+                <h3 class="event-title">
+                    <span>TEACHER'S DAY</span>
+                    <span>CELEBRATION</span>
+                </h3>
+                
+                <div class="event-details">
+                    <div class="detail-item">
+                        <span class="detail-icon">📅</span>
+                        <span class="detail-text">5th September at 11:30 am</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-icon">📍</span>
+                        <span class="detail-text">Room NB103</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Surprise Button -->
+            <div class="surprise-section">
+                <button class="surprise-btn" onclick="showSurprise()">
+                    Click for a Special Message! 🎉
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Surprise Modal -->
+    <div id="surprise-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeSurprise()">&times;</span>
+            <h2>🌟 Special Message 🌟</h2>
+            <p>Dear Teachers,</p>
+            <p>Just like how standard deviation measures the spread of our data, 
+            your teachings have spread knowledge and wisdom across our minds. 
+            You've helped us find our mean, reduced our variance in confusion, 
+            and increased our confidence intervals in life!</p>
+            <p><strong>Thank you for being our statistical significance! 📊❤️</strong></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
